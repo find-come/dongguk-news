@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>동국대 공과대학·첨단융합대학 뉴스</title>
+<style>
+:root{
+  --paper:#F5F6F8; --card:#FFFFFF; --ink:#1B2433; --sub:#5B6575; --line:#DDE1E8;
+  --eng:#D9480F; --adv:#0B7A75; --new:#D9480F;
+}
+@media (prefers-color-scheme: dark){
+  :root{--paper:#12161D; --card:#1A2029; --ink:#E7EAF0; --sub:#9AA4B4; --line:#2A3240; --eng:#FF8A4C; --adv:#3CC4BC; --new:#FF8A4C;}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;line-height:1.55}
+.wrap{max-width:780px;margin:0 auto;padding:28px 18px 80px}
+h1{font-size:1.6rem;margin:0 0 6px;letter-spacing:-.02em}
+.status{color:var(--sub);font-size:.9rem;margin:0}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:22px 0 14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:7px 14px;border-radius:999px;font:inherit;font-size:.9rem;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.chip:focus-visible,.switch:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--eng);outline-offset:2px}
+.switch{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:7px 12px;border-radius:999px;font:inherit;font-size:.9rem;cursor:pointer}
+.switch i{width:34px;height:20px;border-radius:999px;background:var(--line);position:relative;transition:background .15s}
+.switch i::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .15s}
+.switch[aria-checked="true"] i{background:var(--adv)}
+.switch[aria-checked="true"] i::after{transform:translateX(14px)}
+.search{width:100%;padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit;margin-bottom:6px}
+.hint{font-size:.82rem;color:var(--sub);margin:0 0 20px}
+h2{font-size:.95rem;color:var(--sub);font-weight:600;margin:28px 0 8px}
+ul{list-style:none;margin:0;padding:0}
+li{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--eng);border-radius:6px;padding:12px 14px;margin-bottom:8px}
+li.adv{border-left-color:var(--adv)}
+li a{color:var(--ink);text-decoration:none;font-weight:600;font-size:1.02rem}
+li a:hover{text-decoration:underline}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:.84rem;color:var(--sub);margin-top:4px}
+.meta b{color:var(--ink);font-weight:600}
+.new{color:#fff;background:var(--new);font-size:.72rem;font-weight:700;padding:1px 7px;border-radius:4px;margin-right:6px;vertical-align:2px}
+.empty{padding:40px 10px;text-align:center;color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>동국대 공과대학·첨단융합대학 뉴스</h1>
+  <p class="status" id="status">불러오는 중…</p>
+
+  <div class="bar">
+    <div class="chips" id="chips">
+      <button class="chip" data-f="all" aria-pressed="true">전체</button>
+      <button class="chip" data-f="공과대학" aria-pressed="false">공과대학</button>
+      <button class="chip" data-f="첨단융합대학" aria-pressed="false">첨단융합대학</button>
+    </div>
+    <button class="switch" id="notify" role="switch" aria-checked="false"><i></i>새 기사 알림</button>
+  </div>
+
+  <input class="search" id="q" type="search" placeholder="제목·언론사·학과명으로 찾기" aria-label="기사 검색">
+  <p class="hint">평일 오전 9시부터 오후 5시까지 2시간마다 갱신됩니다. 주말·공휴일 기사는 다음 평일 첫 수집에 함께 반영됩니다.
+    알림은 이 페이지가 열려 있을 때(다른 탭 포함) 작동합니다.</p>
+
+  <div id="list"></div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const state = { items: [], filter: "all", q: "", fresh: new Set() };
+const store = {
+  get(k, d){ try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch(e){ return d; } },
+  set(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
+};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const kst = (iso, opt) => new Intl.DateTimeFormat("ko-KR", {timeZone:"Asia/Seoul", ...opt}).format(new Date(iso));
+
+function render(){
+  const q = state.q.trim().toLowerCase();
+  const rows = state.items.filter(i =>
+    (state.filter === "all" || i.groups.includes(state.filter)) &&
+    (!q || (i.title + i.source + i.keywords.join(" ")).toLowerCase().includes(q)));
+  if (!rows.length){
+    $("#list").innerHTML = `<div class="empty">${state.items.length ? "조건에 맞는 기사가 없습니다. 필터나 검색어를 바꿔 보세요." : "아직 수집된 기사가 없습니다. 다음 수집 시간(평일 2시간 간격)을 기다려 주세요."}</div>`;
+    return;
+  }
+  let html = "", day = "";
+  for (const i of rows){
+    const d = kst(i.published, {year:"numeric", month:"long", day:"numeric", weekday:"short"});
+    if (d !== day){ if (day) html += "</ul>"; html += `<h2>${d}</h2><ul>`; day = d; }
+    const adv = i.groups.includes("첨단융합대학") && !i.groups.includes("공과대학");
+    html += `<li class="${adv ? "adv" : ""}">
+      <div>${state.fresh.has(i.id) ? '<span class="new">새 기사</span>' : ""}<a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a></div>
+      <div class="meta"><span>출처 <b>${esc(i.source || "알 수 없음")}</b></span>
+      <span>${kst(i.published, {hour:"numeric", minute:"2-digit", hour12:true})}</span>
+      <span>${esc(i.groups.join(", "))}</span>
+      <span>검색어: ${esc(i.keywords.join(", "))}</span></div></li>`;
+  }
+  $("#list").innerHTML = html + "</ul>";
+}
+
+async function load(first){
+  let data;
+  try {
+    const r = await fetch("data/news.json?t=" + Date.now(), {cache:"no-store"});
+    data = await r.json();
+  } catch(e){ $("#status").textContent = "데이터를 불러오지 못했습니다. 잠시 후 새로고침해 주세요."; return; }
+
+  state.items = data.items;
+  const seenBefore = store.get("seen", null);
+  const seen = new Set(seenBefore || []);
+  const added = data.items.filter(i => !seen.has(i.id));
+  if (seenBefore !== null) added.forEach(i => state.fresh.add(i.id));
+  data.items.forEach(i => seen.add(i.id));
+  store.set("seen", [...seen].slice(-2000));
+
+  if (!first && added.length && store.get("notify", false) && "Notification" in window && Notification.permission === "granted"){
+    new Notification(`동국대 새 뉴스 ${added.length}건`, { body: added[0].title });
+  }
+  document.title = (state.fresh.size ? `(${state.fresh.size}) ` : "") + "동국대 공과대학·첨단융합대학 뉴스";
+  $("#status").textContent = data.updated
+    ? `마지막 수집: ${kst(data.updated, {month:"long", day:"numeric", hour:"numeric", minute:"2-digit", hour12:true})}, 기사 ${data.items.length}건`
+    : "아직 수집 전입니다.";
+  render();
+}
+
+$("#chips").addEventListener("click", e => {
+  const b = e.target.closest(".chip"); if (!b) return;
+  state.filter = b.dataset.f;
+  document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c === b));
+  render();
+});
+$("#q").addEventListener("input", e => { state.q = e.target.value; render(); });
+
+const sw = $("#notify");
+function paintSwitch(){ sw.setAttribute("aria-checked", store.get("notify", false) && Notification.permission === "granted"); }
+sw.addEventListener("click", async () => {
+  if (!("Notification" in window)){ alert("이 브라우저는 알림을 지원하지 않습니다. PC의 크롬·엣지 사용을 권장합니다."); return; }
+  if (store.get("notify", false)){ store.set("notify", false); paintSwitch(); return; }
+  const p = Notification.permission === "granted" ? "granted" : await Notification.requestPermission();
+  if (p === "granted"){ store.set("notify", true); new Notification("알림을 켰습니다", {body:"새 기사가 올라오면 알려 드립니다."}); }
+  else alert("브라우저 설정에서 이 사이트의 알림을 허용해 주세요.");
+  paintSwitch();
+});
+if ("Notification" in window) paintSwitch();
+
+load(true);
+setInterval(() => load(false), 5 * 60 * 1000);   // 5분마다 새 데이터 확인
+</script>
+</body>
+</html>
