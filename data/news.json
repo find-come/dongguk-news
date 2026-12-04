@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-03T14:09:17.878639+09:00",
+ "updated": "2026-12-04T09:31:34.490523+09:00",
  "items": [
+  {
+   "id": "3a91bce3faaa6f32",
+   "title": "산업 AI, 연구 성과 넘어 현장 적용·사업화로 확장",
+   "source": "테크월드",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FNUpsY1JSdF95N0xNNzZ3Zmk1cTN4MFdYYWpXSjJJaGd1cElPdkhOZ0xrVzdZRUtzTHBJLTZTM0NpRmtON3VPOGJ5SjlPeGs1QllDQTQ5bkhXQWpUazBfVGhxWXNGTGVV?oc=5",
+   "published": "2026-12-04T08:30:00+09:00",
+   "first_seen": "2026-12-04T09:31:34.490523+09:00",
+   "groups": [
+    "첨단융합대학"
+   ],
+   "keywords": [
+    "동국대학교 컴퓨터AI학부"
+   ]
+  },
+  {
+   "id": "34e1eac2c77b8605",
+   "title": "딥파인, ECCV·NeurIPS 워크숍서 공간 매핑 자동화·AI 신뢰성 연구 2편 발표",
+   "source": "헬로티",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZQ19KQWZ3Z29WYWM5TUl4b1d4OTAxejhOWWVEMlBTaW9XZ0FhQ2tQQVBPeWx5QnlpMkhXSFRheUN1YU1YRjI1eElhMEZTcjd2Y2w5UEI4T1RDRWVCWWJn?oc=5",
+   "published": "2026-12-03T19:33:35+09:00",
+   "first_seen": "2026-12-04T09:31:34.490523+09:00",
+   "groups": [
+    "첨단융합대학"
+   ],
+   "keywords": [
+    "동국대학교 컴퓨터AI학부"
+   ]
+  },
+  {
+   "id": "0c93295dd2f18caa",
+   "title": "딥파인, 국제 AI 워크숍 논문 발표",
+   "source": "한스경제",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPVmU5SUpzaUFVY0tuZXdBTDNjQV9OZURpRTVSZ2ZtZXc4ZHdmbVVMal8zbExzTzFOek9tVjhrcFRxalVVc09mY25VeFFoRVdVcGFfdnVSdHB5VExNMk1NdkZmMjRSLXR6Nndv?oc=5",
+   "published": "2026-12-03T16:42:33+09:00",
+   "first_seen": "2026-12-04T09:31:34.490523+09:00",
+   "groups": [
+    "첨단융합대학"
+   ],
+   "keywords": [
+    "동국대학교 컴퓨터AI학부"
+   ]
+  },
   {
    "id": "9742cae2382f67b5",
    "title": "[고삼석 칼럼] CES가 보여준 AI 기술 트렌드와 미래",
