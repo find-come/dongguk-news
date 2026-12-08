@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-07T17:25:50.794429+09:00",
+ "updated": "2026-12-08T09:47:26.944123+09:00",
  "items": [
+  {
+   "id": "30c77554b0052718",
+   "title": "[2028정시] 11개교 수능전형 ‘서울대 단계별 지표 변경’ ‘중앙대 서류 33% 신설’",
+   "source": "한입신문",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0bWdHaS1CenpRUXc1bjkzRE1PaVVTTmF3TEF6cFN2MDNtbldDVzR5cFJ2cVE3enhlMzdHeXREb2xBVFlYTHVjblZlaDFUZm1jZkk2ZUZiaUlzN1dobTJuZUNfVklIZ0NOSkE?oc=5",
+   "published": "2026-12-07T16:10:17+09:00",
+   "first_seen": "2026-12-08T09:47:26.944123+09:00",
+   "groups": [
+    "첨단융합대학"
+   ],
+   "keywords": [
+    "동국대 AI융합학부"
+   ]
+  },
+  {
+   "id": "6e0ba0bccc47dea2",
+   "title": "[2027모집요강] 11개교 학종⑫ 일정 ‘면접일 중복 확인’",
+   "source": "한입신문",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Cd2RsdUlEd29hSHhHTHZGSGxRcm55MmlwTjk4ekRnSUVyM1BId1B2cnltNlF0YWFwazJwNklBYVFpTGJYRUFURHJaY3NSUFpmQ2czd21LLThnT0ZBa1MyUUQ5ZW42NVl5?oc=5",
+   "published": "2026-12-05T17:00:00+09:00",
+   "first_seen": "2026-12-08T09:47:26.944123+09:00",
+   "groups": [
+    "공과대학",
+    "첨단융합대학"
+   ],
+   "keywords": [
+    "동국대 공과대학",
+    "동국대 건설환경공학과",
+    "동국대 정보통신공학과",
+    "동국대 건축공학부",
+    "동국대 에너지신소재공학과",
+    "동국대 화공생물공학과",
+    "동국대 기계로봇에너지공학과",
+    "동국대 전자전기공학부",
+    "동국대 산업시스템공학과",
+    "동국대 AI융합학부"
+   ]
+  },
+  {
+   "id": "b6e4650884f16223",
+   "title": "[2027 정시 미니 인터뷰/동국대학교] 박종배 입학처장 “다군 학생부평가 첫 도입… 수능 환산점수·모집군 변화 살펴야”",
+   "source": "한국대학신문",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rSDlrRy1OdzVSNnRrZjZFYjZMY0VsVzdSREs5dTVxVElRUGlHR05uMFlwQ1JGOWtDbkJyUm5YUl9ONENfbk96dy04UEI2Q2s2NWk2Y1prLXZ4Z1J6MGJsdkR3Q2NMUQ?oc=5",
+   "published": "2026-12-05T10:35:00+09:00",
+   "first_seen": "2026-12-08T09:47:26.944123+09:00",
+   "groups": [
+    "첨단융합대학"
+   ],
+   "keywords": [
+    "동국대학교 컴퓨터AI학부"
+   ]
+  },
   {
    "id": "3bec94d9ada4bfa0",
    "title": "[단독][2027수시] ‘추합 규모 가늠’ 지난해 학종 충원율.. 성대 반도체시스템 760% ‘톱’ 충원인원 성대 공학계열 421명 ‘최다’",
@@ -13,7 +65,8 @@
    ],
    "keywords": [
     "동국대 에너지신소재공학과",
-    "동국대 기계로봇에너지공학과"
+    "동국대 기계로봇에너지공학과",
+    "동국대 전자전기공학부"
    ]
   },
   {
@@ -71,6 +124,20 @@
    ],
    "keywords": [
     "동국대학교 컴퓨터AI학부"
+   ]
+  },
+  {
+   "id": "b0ff208d48b59bf4",
+   "title": "동국대 신재철 교수, 교육부장관 표창 수상… 광반도체 기술사업화 기여",
+   "source": "포인트데일리",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zaFdSandPZXV6S0N0d3FOYjdOZzE5SjRZX3g3N1dxSG9HcERQb0NWOGppQ2hZYWN5ck5DcVBxRW9rNVYwd2JfUUJPbFJVVHJydzBLM1hiRnIzOFc0bWZiU3FadkRVRDMydkg5T254RmLSAXRBVV95cUxNbVRaN0xzbzd2dE05T0U5Yl9mLVlXRzJUN05XUXBTQThJdHBMc2puLWN5S29haE9qQ0pydFZrUEttT1ZRM2dZSDdkMnp4bVFvWEZwMENDb3Rid1VoY0U3NmNUdU9DMWYtUXVmLUpCMklnYXZiYQ?oc=5",
+   "published": "2026-12-03T11:27:05+09:00",
+   "first_seen": "2026-12-08T09:47:26.944123+09:00",
+   "groups": [
+    "공과대학"
+   ],
+   "keywords": [
+    "동국대 전자전기공학부"
    ]
   },
   {
@@ -179,6 +246,62 @@
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WVUE3OUpBNmJMdWVYTFdodnFLZ3pISVpWNFBRaEVlVWwzaHhkellkaWRVbm9mLTZLMkxBdEtFV3p4NDNEazN3emN4VlVTMnlyVTQtUWpQdzViLW9DM2pHMVpjalBCQ2hFXzBESEY2MNIBb0FVX3lxTE9WVUE3OUpBNmJMdWVYTFdodnFLZ3pISVpWNFBRaEVlVWwzaHhkellkaWRVbm9mLTZLMkxBdEtFV3p4NDNEazN3emN4VlVTMnlyVTQtUWpQdzViLW9DM2pHMVpjalBCQ2hFXzBESEY2MA?oc=5",
    "published": "2026-12-02T17:02:41+09:00",
    "first_seen": "2026-12-03T13:08:15.525702+09:00",
+   "groups": [
+    "공과대학"
+   ],
+   "keywords": [
+    "동국대 전자전기공학부"
+   ]
+  },
+  {
+   "id": "041ae511bf82cfcf",
+   "title": "동국대 전자전기공학부 신재철 교수, 교육부장관 표창",
+   "source": "Usline(유스라인)",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YMy02WVRydWxFemxXT2ZxelV2SDJLZUMyTF9tQUxZUVdnXzNFQUJZMzZqQmVWa05KaF9BTXdPNVBXMGkweEZyNWl4RVhYQU54R1FGUUZudzI1UF9FM25LenNhbTbSAWhBVV95cUxNbktuYVBxblByZWxtcHpQR0RYVklXYWtaTDNaS3RpY2RXSzhQTWtERXdHV3VFTFMzdnl4U1E4ZWhOY3Z5OXFGNjJtbU1pLXNKbFc0VGZHZkQ4alRHTnZZQXlvay1CWmdTTw?oc=5",
+   "published": "2026-12-02T16:12:28+09:00",
+   "first_seen": "2026-12-08T09:47:26.944123+09:00",
+   "groups": [
+    "공과대학"
+   ],
+   "keywords": [
+    "동국대 전자전기공학부"
+   ]
+  },
+  {
+   "id": "e6c784ea17a51f5d",
+   "title": "고려대, 스타링크 통신 지연 최대 15초 앞서 예측",
+   "source": "매일일보",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzSFRBd0J2cnFzOFFaOXNFMkg1b0NSdURqdWhKdHo0STlRR284eTlKMDdlWG1zcmR5VURSZVJXWloxSGRoRzFtYXlVNVFuRDAtUUFzSU1MTUpKRUhGVU1xcENNdmk?oc=5",
+   "published": "2026-12-02T15:57:53+09:00",
+   "first_seen": "2026-12-08T09:47:26.944123+09:00",
+   "groups": [
+    "공과대학"
+   ],
+   "keywords": [
+    "동국대 전자전기공학부"
+   ]
+  },
+  {
+   "id": "7508b9416ace882d",
+   "title": "상명대 ‘한국일어교육학회 제50회 국제학술대회’ 개최",
+   "source": "매일일보",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yakNxVHpBRlcwcmRIeTR5dk43SVZKUkt0czZxaXJCVjd4SkRtTWJZUllONDh1RFItNDdIb2tfNERjZU41TUxXQ2IzTU1YN0JFZXhzR2JuTkNJN3pjWkNVU1piNHQ?oc=5",
+   "published": "2026-12-02T15:46:13+09:00",
+   "first_seen": "2026-12-08T09:47:26.944123+09:00",
+   "groups": [
+    "공과대학"
+   ],
+   "keywords": [
+    "동국대 전자전기공학부"
+   ]
+  },
+  {
+   "id": "82bafdfddc586543",
+   "title": "신재철 동국대 교수, 산학협력 공로로 교육부장관 표창",
+   "source": "교수신문",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3M2twcThXMDVFdUQxay1Db3NDU2w4ZndHUm4yYXgtQmdaYndRQlJlWmdvenU3YkFma1dHcE9JMkh1VVN5OW83TmtmSXRZV2wxWXFTdnRvTUpEelJISWVHcjlWak41MWc?oc=5",
+   "published": "2026-12-02T15:46:03+09:00",
+   "first_seen": "2026-12-08T09:47:26.944123+09:00",
    "groups": [
     "공과대학"
    ],
