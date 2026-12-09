@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-09T15:20:32.292823+09:00",
+ "updated": "2026-12-09T20:36:08.996377+09:00",
  "items": [
+  {
+   "id": "6facb760abf64546",
+   "title": "동국대 김성준 연구팀, 멤리스터 셀 크기로 기억 지속시간 제어 기술 개발",
+   "source": "교수신문",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Pbl96TXJQNmNBMDdpbDg0eUx2b3lKTE1mRWRhV1ZBWEZpc2FXQ3IwZWRZQTNlUnB0aktldUw2bFNZXzVSd1owMkVReG5NZ2V4OXVpZ3lkMHZxWUIxbUNIZy05T2UwMGs?oc=5",
+   "published": "2026-12-09T17:12:19+09:00",
+   "first_seen": "2026-12-09T20:36:08.996377+09:00",
+   "groups": [
+    "공과대학"
+   ],
+   "keywords": [
+    "동국대 전자전기공학부"
+   ]
+  },
+  {
+   "id": "6c712a10c8ffa235",
+   "title": "K-콘텐츠 전방위 AX…정부, 한국형 엔터테크 육성 시동",
+   "source": "www.ebn.co.kr",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jdWwtb3JSdEVtczJLRklVNUttLXFzaGJrRktJS3dzd2RrWEcwWFJUeFUtVi1faVVadTFYd21jQ2NlMnNrRmtNcE1SQ3ZZb0ZCV283ZkREUVlrNE1XV09pRFI1RTM0TlU4?oc=5",
+   "published": "2026-12-09T14:55:03+09:00",
+   "first_seen": "2026-12-09T20:36:08.996377+09:00",
+   "groups": [
+    "첨단융합대학"
+   ],
+   "keywords": [
+    "동국대 첨단융합대학"
+   ]
+  },
   {
    "id": "947dc3c182e8d8f8",
    "title": "“소자 크기만 바꿨을 뿐인데 기억 수명이 달라진다”…김성준 동국대 전자전기공학부 교수 연구팀, 뉴로모픽 반도체 새 길",
@@ -58,6 +86,20 @@
    ]
   },
   {
+   "id": "7062af75adc0ffbc",
+   "title": "[성신여대, 2027 정시 특집] 첨단분야 모집 대폭 확대, ‘융합AI반도체공학과’ 신설 눈길",
+   "source": "대학저널",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jeXFSdWYwdks5QXdjbXp5UU92XzlRVU8zZFJBMXMwYVRNeDd1bzhVMmZYRTVOVGU1QWh4UGRvSm1STU9WcGtqaHNtckpUU1JybU5RN1FlOEI3N1HSAWpBVV95cUxOampiT2xVOF9NY2ctOUc2RDN1bFRGc0JtanBjclJLMFIyWDBGUmtELThlYmtnbldPSE9rWS1uamlObVNSQWNmeWJpeUw4eFhJMFhIMUg0TzJOZ3MwWXR4R3BZbFFFYnZOa3BB?oc=5",
+   "published": "2026-12-09T11:10:55+09:00",
+   "first_seen": "2026-12-09T20:36:08.996377+09:00",
+   "groups": [
+    "첨단융합대학"
+   ],
+   "keywords": [
+    "동국대 AI융합학부"
+   ]
+  },
+  {
    "id": "aa2a1b0627faca08",
    "title": "봉은사 생전예수재, 청춘의 불안 태우고 희망 밝히다",
    "source": "현대불교",
@@ -99,6 +141,20 @@
    ],
    "keywords": [
     "동국대 전자전기공학부"
+   ]
+  },
+  {
+   "id": "f284123ec0146aa1",
+   "title": "[세한대, 2027 정시 특집] AX 시대를 선도하는 실무형 AI 창의 인재 육성",
+   "source": "대학저널",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00RFNlVDRKWDdHcXBqdWZsLUh2Y1VyOVNXdU5WMzVxYTZaY0R6YjBoYVJmaG9NTy10S2VmMlIzVnF6dkpLRmZ0Y3ZHVUJrZXhWRWJmSVRvTTdOdEnSAWpBVV95cUxOSFJUQWVwNkU0TWNkYXE1ZHNJMV84XzhvT2NTcEFFa0dDVGkyRFR5bjdicHJWYWoyM3REVEtJYkJYXzQ1VVMweURPdGJDb3VTNUZOcS1NSnE5bzVPamM4Ym1vNnlUWm03Y0N3?oc=5",
+   "published": "2026-12-09T10:07:01+09:00",
+   "first_seen": "2026-12-09T20:36:08.996377+09:00",
+   "groups": [
+    "첨단융합대학"
+   ],
+   "keywords": [
+    "동국대 AI융합학부"
    ]
   },
   {
