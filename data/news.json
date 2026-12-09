@@ -1,6 +1,64 @@
 {
- "updated": "2026-12-09T11:12:53.091315+09:00",
+ "updated": "2026-12-09T13:23:20.366193+09:00",
  "items": [
+  {
+   "id": "2d9abbaa706b3468",
+   "title": "동국대 김성준 교수팀, 강유전체 멤리스터 셀 크기 조절로 차세대 뉴로모픽 컴퓨팅 기술 개발",
+   "source": "뉴스티앤티",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmakRWQVRYLWJYbVVLdEl3YXZKQnQwNGhURjVrUnZlREFxLWFPVHVqaGZUOEg0OGRQUExTanJXU1plcFF6OHQ3empmOVhRb0ZES09tUEd1dUZVU3VaeEQzdzlUX2pJdDFtRVE?oc=5",
+   "published": "2026-12-09T12:04:31+09:00",
+   "first_seen": "2026-12-09T13:23:20.366193+09:00",
+   "groups": [
+    "공과대학"
+   ],
+   "keywords": [
+    "동국대 전자전기공학부"
+   ]
+  },
+  {
+   "id": "7be3490d15cffff3",
+   "title": "제21대 동국대 총추위원장에 혜일 스님",
+   "source": "불교닷컴",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83S0dkUjhFM1NvaDhrLUZrNUhySU0yaUpJaEhaQkYtcnFUYUhndEF0SmNkZ1ZtU3BYTHhRTTdKZVJJNDlnLXBMY3dLX1NqWHlZYWU0WWwzYS1qR1oxNHRhZlZhZV9IVWUyZXc?oc=5",
+   "published": "2026-12-09T11:52:04+09:00",
+   "first_seen": "2026-12-09T13:23:20.366193+09:00",
+   "groups": [
+    "공과대학"
+   ],
+   "keywords": [
+    "동국대 기계로봇에너지공학과"
+   ]
+  },
+  {
+   "id": "ef0081d711757234",
+   "title": "'생전예수재'로 불안감은 털고 자신감 찾다",
+   "source": "불교신문",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hYUFQSkVQUVNJZjFsbzVjNGU1RTAtdS1xbkxmOC05VWZVRU9fbUtBaHUzelFXbGthVTFMaGN5LWxoUDJmUUw0WFBlR29ybXdjQ2s0QmdDUDNKZEYxWHhxNUR1TWVJOEk30gFsQVVfeXFMTzgyWFRVXzdWanRqT2l5Tno0MFNuOHRjR2Vfdm1OdFo1MXNIRWhQSllPUkEtbkdaOFVDZFF2ZW9qX3dFbzFhdldKVU9IdUs2Mm4zQ0NLWkdyeVoyVmROcXpyUjZHWDAwajRxbFlL?oc=5",
+   "published": "2026-12-09T11:21:29+09:00",
+   "first_seen": "2026-12-09T13:23:20.366193+09:00",
+   "groups": [
+    "공과대학"
+   ],
+   "keywords": [
+    "동국대 화공생물공학과"
+   ]
+  },
+  {
+   "id": "aa2a1b0627faca08",
+   "title": "봉은사 생전예수재, 청춘의 불안 태우고 희망 밝히다",
+   "source": "현대불교",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hWmtuR1N4eUFrY1BhRVpUN3BPclo4bDJ0UHFZTFpBbEVreFZUa0lGeHdrVDAwc0lSbmtRVmpUNVNzajdfcTdVMC1CbEVsLXE1c1M5dDdtbmNhdVN6M1FoRFd3alkwQ0laa0YzdVE2bw?oc=5",
+   "published": "2026-12-09T10:59:12+09:00",
+   "first_seen": "2026-12-09T13:23:20.366193+09:00",
+   "groups": [
+    "공과대학",
+    "첨단융합대학"
+   ],
+   "keywords": [
+    "동국대 화공생물공학과",
+    "동국대학교 컴퓨터AI학부"
+   ]
+  },
   {
    "id": "115e30af10c502fd",
    "title": "동국대, 작을수록 오래 기억…셀 크기로 AI 반도체 기억력 조절",
