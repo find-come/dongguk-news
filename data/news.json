@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-17T15:00:21.891455+09:00",
+ "updated": "2026-12-17T22:19:09.244478+09:00",
  "items": [
+  {
+   "id": "65ce0f967f1d6906",
+   "title": "[대학광장] 고려대·동국대",
+   "source": "매일일보",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wUUxoVWJlWEtZQVI0TFVsNm1HLXhFN0hMYXpwSU1jT0Vib2JBVW43MERVNzQ1S3pRWl9lQnJ3QVBucDRUMDd0VUljLWRHUWladG5yQWp3WFY2MXp6Sjl1VXVpRlo?oc=5",
+   "published": "2026-12-17T17:01:55+09:00",
+   "first_seen": "2026-12-17T22:19:09.244478+09:00",
+   "groups": [
+    "첨단융합대학"
+   ],
+   "keywords": [
+    "동국대학교 시스템반도체학부"
+   ]
+  },
+  {
+   "id": "7ae36a824236cac9",
+   "title": "동국대, 차세대 AI 반도체 핵심 인공 시냅스 개발",
+   "source": "한국금융경제신문",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SUE5GcC1ETGpRbzFXaXBfeTRBb0MwMzJRc05tYWZmQ3R4cjJGTWtfOFZ6QjlOMjNkWGlnUldTVkdRZ0RVcVRXa2J1bm5OMThZUzdyaS1jMVk5RS1hbjI2Tko2aERLYU1ESkpLWdIBcEFVX3lxTE42WUxHZzE4c1hkOHo1d3hDRGE0TmFzcFVqV0NuR2hGc1ZLandnTXc1QlVEcnNUMXNtZ0g2UHltb1F4ZFBhcmRpS0JvcGdFbGo2dnZZTWJLVGRSNVRXS0VVZzRRUE55ekpLUUFWNTJPV3A?oc=5",
+   "published": "2026-12-17T15:35:54+09:00",
+   "first_seen": "2026-12-17T22:19:09.244478+09:00",
+   "groups": [
+    "첨단융합대학"
+   ],
+   "keywords": [
+    "동국대학교 시스템반도체학부"
+   ]
+  },
+  {
+   "id": "dbcbbde97b216250",
+   "title": "구윤철 전 부총리, 동국대 총장 공모 지원…학내 교수 2명과 경쟁",
+   "source": "서울경제",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PN00yUWpfWXdlVlhLZVRDbkVyS2VjZ1UyT3FYZVkzb1JLTVh0TWFEVXA2LWdERE16T0tEaVJEQ2YxdGZ5ajVPd2xPMTJFOXEyUmfSAVNBVV95cUxNVk1aUmRkR2kxeW4wbmxGUEdpNFBHa3pkd0Z4NzhlUEJrQzFZaXdEQlR6ZWxFX0lHNnBUOG1uMUQ4ZkJQTThzT3hBSnp2U1Q4WE5IZw?oc=5",
+   "published": "2026-12-17T15:04:46+09:00",
+   "first_seen": "2026-12-17T22:19:09.244478+09:00",
+   "groups": [
+    "공과대학"
+   ],
+   "keywords": [
+    "동국대 기계로봇에너지공학과"
+   ]
+  },
   {
    "id": "7b40fbecdbdd9e95",
    "title": "동국대, 뇌 닮은 반도체 소자 개발…누설전류 잡고 정확도 높였다",
@@ -387,6 +429,21 @@
     "동국대 첨단융합대학",
     "동국대학교 첨단융합대학",
     "동국대학교 시스템반도체학부",
+    "동국대학교 지능형네트워크융합학과"
+   ]
+  },
+  {
+   "id": "37ee7f8d138916dc",
+   "title": "[대입 내비게이션] 다군 일반전형 수능 90%+학생부 10% 반영",
+   "source": "미주중앙일보",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CYmRrVW5mallZMDRCX19qZnRmWWs1NWktOU8wRDZ2akExNlpLR25ZcHVzZ3Axa2FMMmd5UTVUYmJRQV93T1h2a3VGNVNXRnlwSTBTaFB1OUJVSEFoSWVxdzZB?oc=5",
+   "published": "2026-12-16T05:31:00+09:00",
+   "first_seen": "2026-12-17T22:19:09.244478+09:00",
+   "groups": [
+    "첨단융합대학"
+   ],
+   "keywords": [
+    "동국대학교 첨단융합대학",
     "동국대학교 지능형네트워크융합학과"
    ]
   },
