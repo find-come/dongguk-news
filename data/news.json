@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-18T09:59:37.434038+09:00",
+ "updated": "2026-12-18T13:11:20.707722+09:00",
  "items": [
+  {
+   "id": "05c985f391bff640",
+   "title": "구윤철 전 경제부총리, 퇴임 석 달 만에 동국대 총장 도전",
+   "source": "아시아경제",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16NHR0ZTVscndPdlk4MEsyZkVBcUFIcE1wbnY1N3FERFdRZng0ajd2N05ucEJoMmkxbDB6aEtSR1I3S21QN0p3V1Z3RDNvRmZSRHNvM2d4bHRNRWdpcXBybg?oc=5",
+   "published": "2026-12-18T12:29:23+09:00",
+   "first_seen": "2026-12-18T13:11:20.707722+09:00",
+   "groups": [
+    "공과대학"
+   ],
+   "keywords": [
+    "동국대 기계로봇에너지공학과"
+   ]
+  },
+  {
+   "id": "e0bf284a0710a963",
+   "title": "서울대부터 카이스트·NYU까지…올해 연예계 ‘자식 농사’ 풍년이요",
+   "source": "스포츠경향",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ralN1QUxZM1hZbUtTbzFUY0Y1TnFxZmdxaTJzZzNfazlCMWJsMWpJQlBlMDhzbi1mRGNZaDQyOFp5eDdoRGhiMnU4MW1ESDJVdDhKa2taX3pCNVNhT3fSAWNBVV95cUxPbXF1SUZiNVlneWlPQ0E5WEc0VHhFa0o0bk1VQjE5ZVpDd251d2hlQlMybm5ydGctVGhxdEN3ZDNKcnNKRUcyUFl5NXU2b2Z3cGhxQnh3c1h6Q1VaaUZFNkZOVVk?oc=5",
+   "published": "2026-12-18T11:34:00+09:00",
+   "first_seen": "2026-12-18T13:11:20.707722+09:00",
+   "groups": [
+    "공과대학"
+   ],
+   "keywords": [
+    "동국대학교 공과대학"
+   ]
+  },
+  {
+   "id": "0b24f31324f2303d",
+   "title": "동국대 연구팀, 누설전류 줄인 '차세대 AI 반도체 소자' 개발",
+   "source": "아시아경제",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fdkhOa1hEWlVucGV4b3ZDX3JLOHcyMzhRVnhwZHFKdXllUlM0ZVg1VlUwTUExb3VfSWxHb0dfTzRvUERrZWVscTlmMEhwbUg4ZERUSXB4V0FXclhOS2M4ZA?oc=5",
+   "published": "2026-12-18T11:05:00+09:00",
+   "first_seen": "2026-12-18T13:11:20.707722+09:00",
+   "groups": [
+    "첨단융합대학"
+   ],
+   "keywords": [
+    "동국대학교 시스템반도체학부"
+   ]
+  },
   {
    "id": "65ce0f967f1d6906",
    "title": "[대학광장] 고려대·동국대",
@@ -440,11 +482,13 @@
    "published": "2026-12-16T05:31:00+09:00",
    "first_seen": "2026-12-17T22:19:09.244478+09:00",
    "groups": [
-    "첨단융합대학"
+    "첨단융합대학",
+    "공과대학"
    ],
    "keywords": [
     "동국대학교 첨단융합대학",
-    "동국대학교 지능형네트워크융합학과"
+    "동국대학교 지능형네트워크융합학과",
+    "동국대학교 공과대학"
    ]
   },
   {
