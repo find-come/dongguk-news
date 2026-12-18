@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-18T14:31:42.877046+09:00",
+ "updated": "2026-12-18T21:55:19.449694+09:00",
  "items": [
+  {
+   "id": "9e4c06647f5f0c50",
+   "title": "국회 문체위원장 이재정 의원실ㆍ한국인공지능콘텐츠산업협회(준), 'AI 전환 시대, 콘텐츠산업의 미래를 설계하다' 정책토론회 성료",
+   "source": "전자신문",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1uUkVxOTRsaUM0MEJKdFdNZ1hpUDc5a1E0cHV0UURfcXpwTnNiLU1fNmprcjV5dTBHTUJJbHdFU0lnTXJveFJ0RDJuOGY3dw?oc=5",
+   "published": "2026-12-18T17:09:10+09:00",
+   "first_seen": "2026-12-18T21:55:19.449694+09:00",
+   "groups": [
+    "첨단융합대학"
+   ],
+   "keywords": [
+    "동국대 첨단융합대학",
+    "동국대학교 첨단융합대학"
+   ]
+  },
   {
    "id": "2893ecbc5a9c1f53",
    "title": "동국대, 2027학년도 정시 전화상담에 ‘AI 상담봇’ 도입",
@@ -337,6 +352,20 @@
    ],
    "keywords": [
     "동국대학교 시스템반도체학부"
+   ]
+  },
+  {
+   "id": "64040347ea2b0335",
+   "title": "동국대, 2027학년도 정시 AI 상담봇 도입",
+   "source": "대학IN",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90TEc5NUs2WTRnZkZrSmRsb2w4ZlRRWkJVNzI4RjFSUFR6NzRtdFNMeVhXb2tobGdoUUkzN2w3dmZwRDNTNXR2OE5QRERnTGNwZ2JaelpjNjQ1TWVyWXd5RXdSZy0tZFc0Y1dfbtIBcEFVX3lxTE5sQUlQa0FxTXF4NUlBbmxEM2w5XzVYX254d2lMLVR5THVjSGI2RVprMFNCWVE2N0laNUo5YWktQWFHVGRGeWRqcnRmb0JPQWt3VjV5MkptbURkcEtIXzBCNkFUdjNMWmdiVlhrVlVpTGk?oc=5",
+   "published": "2026-12-16T13:53:14+09:00",
+   "first_seen": "2026-12-18T21:55:19.449694+09:00",
+   "groups": [
+    "첨단융합대학"
+   ],
+   "keywords": [
+    "동국대학교 지능형네트워크융합학과"
    ]
   },
   {
