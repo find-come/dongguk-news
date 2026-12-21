@@ -1,6 +1,49 @@
 {
- "updated": "2026-12-18T21:55:19.449694+09:00",
+ "updated": "2026-12-21T10:16:54.951568+09:00",
  "items": [
+  {
+   "id": "34b96f02a9aa1497",
+   "title": "[단독] [2027대입잣대] 상위15개대 공학 취업률 70.9%.. 고대 77.7% ‘최고’ 성대 한대 서강대 이대 톱5",
+   "source": "베리타스알파",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRc3ZySWdUbDhBQlNlbzRVcWtkUVpob2xZdlFaLTNrTDM0cFZDYVZjMUdXUTJNczBHb3QzaWwxdjVuM3ZIY3VfUjFTdC1TVWFPWTlkdVFfTC1nMXpkVERnemRnNU9HMVk4U2F6Wg?oc=5",
+   "published": "2026-12-18T17:28:00+09:00",
+   "first_seen": "2026-12-21T10:16:54.951568+09:00",
+   "groups": [
+    "공과대학"
+   ],
+   "keywords": [
+    "동국대 공과대학"
+   ]
+  },
+  {
+   "id": "3aa60e895e91916e",
+   "title": "[단독] 한양대 2026입결.. 정시 수능 백분위 80%평균 의예 98.38 ‘최고' 반도체공 기계공/에너지공 톱3",
+   "source": "베리타스알파",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1COHl3enJrYVRWWE5VS3RBczViRXRLZ25kTW1vMTcwS05hbW9iUFlkOWZrd0N4bnYxc21MY3BwSGh0eWhjQ0xrSmFJRHpxQXpwN3lXVUZ6Wi1pckw2bUxnWjBaQmgxQlA4OENTag?oc=5",
+   "published": "2026-12-18T17:28:00+09:00",
+   "first_seen": "2026-12-21T10:16:54.951568+09:00",
+   "groups": [
+    "공과대학"
+   ],
+   "keywords": [
+    "동국대 건설환경공학과",
+    "동국대 건축공학부"
+   ]
+  },
+  {
+   "id": "cf51be0cfdd162d6",
+   "title": "동국대 김성곤/이용혁 교수팀 리튬금속전지 수명/성능 함께 높이는 고분자 전해질 개발.. '독일 막스플랑크 프리츠하버연구소와 공동연구 국제학술지 게재'",
+   "source": "베리타스알파",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OQURsQkk1Y0hBT21abWlKMk01N3ZhV0dpUjVDOUxyeExDSHZYWHFCLXZuUXlpREdyRm9BYVQ1V3hRZUJQRzF4NHZRZUNRRy12LWR6RnFGYVZPZU9uRV9LSWNUUjFySFgzX0l3OQ?oc=5",
+   "published": "2026-12-18T17:28:00+09:00",
+   "first_seen": "2026-12-21T10:16:54.951568+09:00",
+   "groups": [
+    "공과대학"
+   ],
+   "keywords": [
+    "동국대 화공생물공학과"
+   ]
+  },
   {
    "id": "9e4c06647f5f0c50",
    "title": "국회 문체위원장 이재정 의원실ㆍ한국인공지능콘텐츠산업협회(준), 'AI 전환 시대, 콘텐츠산업의 미래를 설계하다' 정책토론회 성료",
@@ -80,10 +123,13 @@
    "published": "2026-12-17T17:01:55+09:00",
    "first_seen": "2026-12-17T22:19:09.244478+09:00",
    "groups": [
-    "첨단융합대학"
+    "첨단융합대학",
+    "공과대학"
    ],
    "keywords": [
-    "동국대학교 시스템반도체학부"
+    "동국대학교 시스템반도체학부",
+    "동국대 공과대학",
+    "동국대학교 공과대학"
    ]
   },
   {
@@ -112,6 +158,20 @@
    ],
    "keywords": [
     "동국대 기계로봇에너지공학과"
+   ]
+  },
+  {
+   "id": "7df5d3360cd68bce",
+   "title": "동국대, 뇌 닮은 반도체 소자 개발…누설전류 잡고 정확도 높였다",
+   "source": "파이낸셜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aQ3BzNkpSMm45WlJobVdCWXJJYkVGNS1Nc1BibHM5ZmZUZ0FlQXFyQ1VseWs4VkdKd3B6NkJubmpwREdzYjBGcTFKaUdwU0JJSGF1ZmItT2ZPZw?oc=5",
+   "published": "2026-12-17T10:37:16+09:00",
+   "first_seen": "2026-12-21T10:16:54.951568+09:00",
+   "groups": [
+    "첨단융합대학"
+   ],
+   "keywords": [
+    "동국대학교 시스템반도체학부"
    ]
   },
   {
@@ -257,6 +317,20 @@
    ]
   },
   {
+   "id": "39abc25d3efb9b7e",
+   "title": "동국대 총장후보에 구윤철 전 부총리, 김용현·임중연 교수 지원",
+   "source": "불교신문",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GcDcwVzBuOW9jUTVNVmNMRmN0ZENFSUQ1U3lFbzdWVVFocGxRQVc0SF9FQUI5RU9wdGNMdXJmaXRhVnNLeW81ajZ5TGwwLU1fdEk5M2k1aVhfRk1SeS1HMmdLczV3MUdM0gFsQVVfeXFMTzlQY1A0YzVLZkJsUWJqRkVnQmdEOWdMbnVZNjhGNnVWR2NSTWZ5MVpqMHlaS2toYmVuWTFjcjYtNGNTS3M5VzJ1NWNPU3M5aXpXLWlHWGs3Z19lYUhGMFlBb21DbzRaZk1fRjI1?oc=5",
+   "published": "2026-12-16T17:26:47+09:00",
+   "first_seen": "2026-12-21T10:16:54.951568+09:00",
+   "groups": [
+    "공과대학"
+   ],
+   "keywords": [
+    "동국대 기계로봇에너지공학과"
+   ]
+  },
+  {
    "id": "c0decc79797d3c60",
    "title": "2027학년도 성신여대 정시 주요사항과 변경사항",
    "source": "에듀진 인터넷 교육신문",
@@ -365,7 +439,8 @@
     "첨단융합대학"
    ],
    "keywords": [
-    "동국대학교 지능형네트워크융합학과"
+    "동국대학교 지능형네트워크융합학과",
+    "동국대학교 시스템반도체학부"
    ]
   },
   {
@@ -481,6 +556,22 @@
     "첨단융합대학"
    ],
    "keywords": [
+    "동국대학교 지능형네트워크융합학과",
+    "동국대학교 시스템반도체학부"
+   ]
+  },
+  {
+   "id": "8c85a57dcb85edd5",
+   "title": "동국대, 2027학년도 정시 전화상담 ‘AI 상담봇’ 도입",
+   "source": "유니메이트 알파",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WS01EaHRVeGVkaERuakx1ZW8xX2dRcVFPaXhsUHd1SlpyOU5OSEx3OXlGdWtZVzMyUVVaRjVjQnA4eFlfaVJEM0tQRkFTVDVyQ1AzMV9ERFR6NWtNRzB4bTdSTjdIaXNZTk9OTw?oc=5",
+   "published": "2026-12-16T09:51:14+09:00",
+   "first_seen": "2026-12-21T10:16:54.951568+09:00",
+   "groups": [
+    "첨단융합대학"
+   ],
+   "keywords": [
+    "동국대학교 시스템반도체학부",
     "동국대학교 지능형네트워크융합학과"
    ]
   },
@@ -718,6 +809,20 @@
    ],
    "keywords": [
     "동국대 산업시스템공학과"
+   ]
+  },
+  {
+   "id": "10b3bb44ace67615",
+   "title": "\"동국대 책거리는 '사찰음식'으로\"...'선재스님'과 함께한 종강 파티",
+   "source": "BBS불교방송",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wLXpmZ0k1OEExTXE3NXdtenRBQllIdGJPZnVpelQxMmo1dXBtTlJTUk5zVjBQZHl5cnFyamotQ1ZPelJodmZ4NUIxakFnRWQ3Ymw4c2FoeTFGYU1WRHJsbG16U1F0UnZuSHU0?oc=5",
+   "published": "2026-12-15T01:15:00+09:00",
+   "first_seen": "2026-12-21T10:16:54.951568+09:00",
+   "groups": [
+    "공과대학"
+   ],
+   "keywords": [
+    "동국대 화공생물공학과"
    ]
   },
   {
