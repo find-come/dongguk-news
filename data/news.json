@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:59:33.257359+09:00",
+ "updated": "2026-12-30T01:30:21.149599+09:00",
  "items": [
   {
    "id": "c19fc59b9d1c9ac2",
@@ -30,6 +30,20 @@
     "동국대 건설환경공학과",
     "동국대 화공생물공학과",
     "동국대 전자전기공학부"
+   ]
+  },
+  {
+   "id": "cfbaf49a45d9848c",
+   "title": "[Who Is ?] 유지범 성균관대학교 총장",
+   "source": "비즈니스포스트",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tOFByMGVRMmhjellfdnJGcWhEV2dmVE51c1BjaUVfQzd6elJwcnVLMl9JMHBVYWNkeUhMWnNHeWdlLUZSci1xek5JcTFzUU50UUdKcDBpYTR2T3g0TEdXNmE5SEotcjFnNXNhLWtOaVBhRGs?oc=5",
+   "published": "2026-12-29T07:00:00+09:00",
+   "first_seen": "2026-12-30T01:30:21.149599+09:00",
+   "groups": [
+    "공과대학"
+   ],
+   "keywords": [
+    "동국대학교 공과대학"
    ]
   },
   {
@@ -660,10 +674,12 @@
    "published": "2026-12-23T10:05:02+09:00",
    "first_seen": "2026-12-23T14:55:36.752845+09:00",
    "groups": [
-    "첨단융합대학"
+    "첨단융합대학",
+    "공과대학"
    ],
    "keywords": [
-    "동국대 첨단융합대학"
+    "동국대 첨단융합대학",
+    "동국대 기계로봇에너지공학과"
    ]
   },
   {
