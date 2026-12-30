@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-30T01:30:21.149599+09:00",
+ "updated": "2026-12-30T15:12:30.423313+09:00",
  "items": [
+  {
+   "id": "4747638bab0860ca",
+   "title": "[박상진의 인문학산책 16]포항의 청소년, 철과 빛으로 AI 미래를 창작하자(2)",
+   "source": "영남경제",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51MUEteGRCd2dkRTVxZWJiZ2pFVTZxM2JBYmxwWnFyWF9wMk5MZktSZ09VWUgzWHF3TjNJeWRTbk9PSkQxaUQ1aVVfam5iZDdHYVZISllMblhlQTZBcmg4RXhLdy1LLWc?oc=5",
+   "published": "2026-12-30T09:07:31+09:00",
+   "first_seen": "2026-12-30T15:12:30.423313+09:00",
+   "groups": [
+    "공과대학"
+   ],
+   "keywords": [
+    "동국대학교 공과대학"
+   ]
+  },
+  {
+   "id": "a0f3cce3901301cb",
+   "title": "다군 일반전형 ‘수능 90%+학생부 10%’로",
+   "source": "동아일보",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fcmpQWl9KcDBMcGctTW55ME0xeXhTQzVrSzlfNF9XcEIwLW1DcU83UmhpY3NCdk9sRTRCWDNfVVdSRGFkUDV6NHoyUE9WYV9jNkJESWQzVnBENkttMkRBa1NmNVRjZ9IBZkFVX3lxTE5fcmpQWl9KcDBMcGctTW55ME0xeXhTQzVrSzlfNF9XcEIwLW1DcU83UmhpY3NCdk9sRTRCWDNfVVdSRGFkUDV6NHoyUE9WYV9jNkJESWQzVnBENkttMkRBa1NmNVRjZw?oc=5",
+   "published": "2026-12-30T04:30:00+09:00",
+   "first_seen": "2026-12-30T15:12:30.423313+09:00",
+   "groups": [
+    "첨단융합대학"
+   ],
+   "keywords": [
+    "동국대학교 시스템반도체학부",
+    "동국대학교 지능형네트워크융합학과"
+   ]
+  },
   {
    "id": "c19fc59b9d1c9ac2",
    "title": "동국대 WISE캠퍼스, 2027학년도 가· 다군 정시모집 원서접수",
@@ -44,6 +73,20 @@
    ],
    "keywords": [
     "동국대학교 공과대학"
+   ]
+  },
+  {
+   "id": "379943db08808d84",
+   "title": "동국대 WISE캠퍼스, 2027학년도 가군, 다군 정시모집 원서접수",
+   "source": "헤럴드경제",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02VFNDaGh6aG1YSEl0N0UxTVNGWThHTEZVX1lvcjFDUThUUjVKLThNWllTWE5jbjBSejhPU0JBQVJXUWFTS3NaWTI0R2tIUTR4R1NmeEhn?oc=5",
+   "published": "2026-12-29T04:59:10+09:00",
+   "first_seen": "2026-12-30T15:12:30.423313+09:00",
+   "groups": [
+    "공과대학"
+   ],
+   "keywords": [
+    "동국대 정보통신공학과"
    ]
   },
   {
@@ -387,6 +430,20 @@
    ]
   },
   {
+   "id": "1452bb6b253f712a",
+   "title": "\"마음먹고 나왔다\" 최강 한파 뚫고 모인 동국대생들… '曺 탄핵 규탄' 가결",
+   "source": "한국일보",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sNXowZWx2WDJpY3NYbjBIcDdRRlk4a0thdWFmSDB1Ni1EMHFMeVZoMWpUd3JKUGZNR0dWeWMwaDdqRXFhbFdXNks4WVl6bkVYQmIxcXJNTW5OV0YwbFIyUzcwbHhKd0x2cHpiNWFR0gFzQVVfeXFMT1pycmw4bHROdm4xNmwzbnVldlJNZFZqMVhGenl1OVh1SDFxMHFyZUUxYno3RFVuYmJIeXFVTjFzeEZ3MzNjT2YtOHlsd3VqLU5oUnNUeVFpYVhvTWw2dmpzZ2thbm00U2dLQ25aOG1oMXBRSQ?oc=5",
+   "published": "2026-12-26T23:03:00+09:00",
+   "first_seen": "2026-12-30T15:12:30.423313+09:00",
+   "groups": [
+    "공과대학"
+   ],
+   "keywords": [
+    "동국대 화공생물공학과"
+   ]
+  },
+  {
    "id": "207f9026048d51fc",
    "title": "동국대 10년 만에 학생총회…한파 속 1301명 모여 '曺탄핵 규탄' 논의",
    "source": "뉴시스",
@@ -532,6 +589,20 @@
    ],
    "keywords": [
     "동국대 AI융합학부"
+   ]
+  },
+  {
+   "id": "10b36ac33c3fad30",
+   "title": "구윤철 전 부총리, 동국대 총장 후보로…교수들 “낙하산 인선 바로잡아야”",
+   "source": "교수신문",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzLTJBdEdjWlFVbG1hblJPLXBCVjRHM3ZBSEZmNWpnNmZXaUxCOVNZc18xUWxYekRlX3ZFZW1kNTZQRUxNOGhwU0J4dW9vNFQyZ1FDVFV4Z3RSWFkwbndxT3p3RGtJZG8?oc=5",
+   "published": "2026-12-24T15:31:51+09:00",
+   "first_seen": "2026-12-30T15:12:30.423313+09:00",
+   "groups": [
+    "공과대학"
+   ],
+   "keywords": [
+    "동국대 기계로봇에너지공학과"
    ]
   },
   {
