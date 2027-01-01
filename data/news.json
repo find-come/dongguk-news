@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:45:44.380124+09:00",
+ "updated": "2027-01-02T01:38:32.667990+09:00",
  "items": [
   {
    "id": "e56e277964408628",
@@ -44,6 +44,20 @@
    ],
    "keywords": [
     "동국대 기계로봇에너지공학과"
+   ]
+  },
+  {
+   "id": "a2a539a0d7f1dfc8",
+   "title": "동국대 김성준 교수 연구팀, 수직 적층 멤리스터 기반 AI 반도체 기술 개발",
+   "source": "로이슈",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TSVJod3JhVUtWZ196bm41TUlDd2JfUWxsNDBVbmEtUlRPNmpOalNxd3NhN3BWX1lqODBIR1FUUGdsOG5vQ0p1b1FaakpMZmRNNlljUDh3cTRBNlhJLWdJZXlzQWRubjZnS1pFT25DdWVoUUJFOVhERUpn?oc=5",
+   "published": "2026-12-31T16:41:01+09:00",
+   "first_seen": "2027-01-02T01:38:32.667990+09:00",
+   "groups": [
+    "공과대학"
+   ],
+   "keywords": [
+    "동국대 전자전기공학부"
    ]
   },
   {
